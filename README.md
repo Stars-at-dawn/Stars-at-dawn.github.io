@@ -45,6 +45,16 @@ r.Streaming.UsingNewKuroStreaming=0
 ---
 ---
 
+### 序列073-白芷-含芳
+
+预览图：
+
+链接①: https://pan.baidu.com/s/17qbCR40Sbzpl5FwAhL1H0g?pwd=6c95 提取码: 6c95
+
+链接②: https://workupload.com/file/qUSS2ZyMZLA 提取码: star
+
+---
+
 ### 序列071-绯雪-月浮霜-V1.1
 
 预览图：https://gamebanana.com/mods/743180
