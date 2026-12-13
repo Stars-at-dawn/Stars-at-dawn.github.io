@@ -45,9 +45,19 @@ r.Streaming.UsingNewKuroStreaming=0
 ---
 ---
 
-### 序列073-白芷-含芳
+### 序列072-卜灵 - 镇幽
 
 预览图：
+
+链接①: https://pan.baidu.com/s/1SWz5wbe9VyOaXNFo90eQxw?pwd=pgd6 提取码: pgd6
+
+链接②: https://workupload.com/file/VkvYXUhFHb5 提取码: star
+
+
+
+### 序列073-白芷-含芳
+
+预览图：https://gamebanana.com/mods/752476
 
 链接①: https://pan.baidu.com/s/17qbCR40Sbzpl5FwAhL1H0g?pwd=6c95 提取码: 6c95
 
