@@ -47,7 +47,7 @@ r.Streaming.UsingNewKuroStreaming=0
 
 ### 序列072-卜灵 - 镇幽
 
-预览图：
+预览图：https://gamebanana.com/mods/756375
 
 链接①: https://pan.baidu.com/s/1SWz5wbe9VyOaXNFo90eQxw?pwd=pgd6 提取码: pgd6
 
@@ -102,15 +102,15 @@ V1.1
 
 ---
 
-### 锁暝-序列065-小师妹 - 国风·鸿韵 -V1.0
+### 锁暝-序列065-小师妹 - 国风·鸿韵 -V1.1
 
 预览图：https://gamebanana.com/mods/731188
 
-胸部大小切换键
+胸部大小切换键、黑丝切换键、多面板预设保存功、眼睛贴图修改、平足切换键、脖子穿模修复
 
-链接①: https://pan.baidu.com/s/1Lsofa2F2YDK93qlHzKbtZA?pwd=ibip 提取码: ibip
+链接①: https://pan.baidu.com/s/1ejEzXPdiXxhPwPi8k4poGg?pwd=nq8t 提取码: nq8t
 
-链接②: https://workupload.com/file/6ChnSyXKx5A 提取码: star
+链接②: https://workupload.com/file/G3NmyxuthaP 提取码: star
 
 
 
