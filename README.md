@@ -88,18 +88,6 @@ V1.1
 
 链接②: https://workupload.com/file/M2gDYTrpsBD 提取码: star
 
-
-
-### 琳奈-清凉薄荷糖-序列069-V1.1
-
-预览图：https://gamebanana.com/mods/737443
-
-身体贴图优化、完整版切换
-
-链接①: https://pan.baidu.com/s/1AErN6p_7n8I1VV694DRG_g?pwd=mhvj 提取码: mhvj
-
-链接②: https://workupload.com/file/EwhuWFmAVJc 提取码: star
-
 ---
 
 ### 锁暝-序列065-小师妹 - 国风·鸿韵 -V1.1
