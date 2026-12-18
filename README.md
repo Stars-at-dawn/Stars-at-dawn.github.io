@@ -45,6 +45,16 @@ r.Streaming.UsingNewKuroStreaming=0
 ---
 ---
 
+### 序列049 - 秧秧·玄凤
+
+预览图：[序列049 - 秧秧·玄凤 | Patreon 上的 晨星](https://www.patreon.com/Morning__Star/posts/xu-lie-049-yang-178636658)
+
+链接①:  https://pan.baidu.com/s/1RXICgYKiscvXihO1ACszqg?pwd=ni7x 提取码: ni7x
+
+链接②:  https://workupload.com/file/5w5Sj6YfsJf 提取码: star
+
+
+
 ### 序列072-卜灵 - 镇幽
 
 预览图：https://gamebanana.com/mods/756375
