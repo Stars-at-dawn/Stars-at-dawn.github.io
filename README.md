@@ -75,16 +75,17 @@ r.Streaming.UsingNewKuroStreaming=0
 
 ---
 
-### 序列071-绯雪-月浮霜-V2.0
+### 序列071-绯雪-月浮霜-V2.1
 
 预览图：https://gamebanana.com/mods/743180
 
+**V2.1: 修复腿部发白问题**
 **V2.0: 新增腿环模型、外套肩部的透明度切换、声痕添加（大腿）、黑丝添加**
 （由于白丝真的不好做，以后做出好看的再加吧(。>︿<)_θ）
 
-链接①: https://pan.baidu.com/s/1HdNLeqtVQ9k2xDRox2w2BA?pwd=rcge 提取码: rcge
+链接①: https://pan.baidu.com/s/1l0UvS9811S1BUBi5ePNX2A?pwd=y6rp 提取码: y6rp
 
-链接②: https://workupload.com/file/NJmU9GXfunT 提取码: star
+链接②: https://workupload.com/file/qHtqwkv9Pxs 提取码: star
 
 
 
