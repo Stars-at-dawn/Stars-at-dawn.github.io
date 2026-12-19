@@ -75,28 +75,28 @@ r.Streaming.UsingNewKuroStreaming=0
 
 ---
 
-### 序列071-绯雪-月浮霜-V1.1
+### 序列071-绯雪-月浮霜-V2.0
 
 预览图：https://gamebanana.com/mods/743180
 
-**V1.1: 修复敞开外套背部穿模问题**
+**V2.0: 新增腿环模型、外套肩部的透明度切换、声痕添加（大腿）、黑丝添加**
+（由于白丝真的不好做，以后做出好看的再加吧(。>︿<)_θ）
 
-链接①: https://pan.baidu.com/s/1BDHJF4LCUXLD_n-0K624Wg?pwd=qp77 提取码: qp77
+链接①: https://pan.baidu.com/s/1HdNLeqtVQ9k2xDRox2w2BA?pwd=rcge 提取码: rcge
 
-链接②: https://workupload.com/file/XnphfDNjPj3 提取码: star
+链接②: https://workupload.com/file/NJmU9GXfunT 提取码: star
 
 
 
-### 莉莉-梦-序列070-V1.1
+### 莉莉-梦-序列070-V1.2
 
 预览图：https://gamebanana.com/mods/740305
 
-V1.1
-**面板多预设保存功能制作（ALT + 数字键 可以做到快速切换保存的预设）**
+**V1.2：袜子穿模修复、原版头纱白色切换键添加、透明高跟鞋（也是提了好几次了(～￣▽￣)～ ）**
 
-链接①:  https://pan.baidu.com/s/1oUuCfPu7RUb5MVuKqO_G8w?pwd=rmnu 提取码: rmnu
+链接①: https://pan.baidu.com/s/1C0Mv2-V3NesEKTfb7FJAbQ?pwd=7das 提取码: 7das
 
-链接②: https://workupload.com/file/M2gDYTrpsBD 提取码: star
+链接②: https://workupload.com/file/f2pP4ZUdxF9 提取码: star
 
 ---
 
@@ -165,17 +165,16 @@ V2.2(修复累充腿饰冲突) 大幅重构
 
 
 
-### 清宵 - 邪 · 剑仙 - 序列060
+### 清宵 - 邪 · 剑仙 - 序列060-V3.8
 
 预览图：https://gamebanana.com/mods/710761
 
-体型调整功能
+**V3.8：DHash槽位修改替换RabbitFX固定方式、新增面板多预设保存功能（ALT + 1234 可以快速切换）**
+**湿身（目前有BUG，暂时还未添加，预计过几天）**
 
-湿身（目前有BUG）
+链接①: https://pan.baidu.com/s/1hlpdIed3Od74vkak9fiU5A?pwd=acq8 提取码: acq8
 
-链接①: https://pan.baidu.com/s/1Ufy0pjMUBK1ot4O8ezrHPg?pwd=g34u 提取码: g34u 
-
-链接②: https://workupload.com/file/FYAKVs4bpFb 提取码: star
+链接②: https://workupload.com/file/D2aQRkyHnyj 提取码: star
 
 
 
