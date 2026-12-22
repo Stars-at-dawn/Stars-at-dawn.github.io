@@ -45,13 +45,13 @@ r.Streaming.UsingNewKuroStreaming=0
 ---
 ---
 
-## 序列075-安娜-红蔷薇-果
+### 序列075-安娜-红蔷薇-果
 
-预览图：
+预览图：https://www.patreon.com/Morning__Star/posts/xu-lie-075-nuo-179061649
 
-链接①:  https://pan.baidu.com/s/1Qqb9KanJIL8cPQxwLHTd-g?pwd=5dzq 提取码: 5dzq
+链接①:  https://pan.baidu.com/s/1sO7HZ8fjGYJeS8wDtRd_2A?pwd=5uu4 提取码: 5uu4
 
-链接②:  https://workupload.com/file/RZZASrXJ4nT 提取码: star
+链接②:  https://workupload.com/file/SxUDKG6EqDQ 提取码: star
 
 
 
