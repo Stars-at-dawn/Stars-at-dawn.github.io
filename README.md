@@ -45,9 +45,9 @@ r.Streaming.UsingNewKuroStreaming=0
 ---
 ---
 
-### 序列075-安娜-红蔷薇-果
+### 序列075-安娜-红蔷薇-V1.0
 
-预览图：https://www.patreon.com/Morning__Star/posts/xu-lie-075-nuo-179061649
+预览图：https://gamebanana.com/mods/761453
 
 链接①:  https://pan.baidu.com/s/1sO7HZ8fjGYJeS8wDtRd_2A?pwd=5uu4 提取码: 5uu4
 
