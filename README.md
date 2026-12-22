@@ -45,6 +45,16 @@ r.Streaming.UsingNewKuroStreaming=0
 ---
 ---
 
+## 序列075-安娜-红蔷薇-果
+
+预览图：
+
+链接①:  https://pan.baidu.com/s/1Qqb9KanJIL8cPQxwLHTd-g?pwd=5dzq 提取码: 5dzq
+
+链接②:  https://workupload.com/file/RZZASrXJ4nT 提取码: star
+
+
+
 ### 序列049 - 秧秧·玄凤
 
 预览图：[序列049 - 秧秧·玄凤 | Patreon 上的 晨星](https://www.patreon.com/Morning__Star/posts/xu-lie-049-yang-178636658)
