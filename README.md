@@ -45,6 +45,16 @@ r.Streaming.UsingNewKuroStreaming=0
 ---
 ---
 
+### 序列076-露希尔-活力猫猫-V1.0
+
+预览图：https://gamebanana.com/mods/762052
+
+链接①: https://pan.baidu.com/s/1tV4VPBevb8KhU64_rVwrzg?pwd=dtta 提取码: dtta
+
+链接②: https://workupload.com/file/RUZKDDgt8Lt  提取码: star
+
+
+
 ### 序列075-安娜-红蔷薇-V1.0
 
 预览图：https://gamebanana.com/mods/761453
