@@ -75,16 +75,6 @@ r.Streaming.UsingNewKuroStreaming=0
 
 
 
-### 序列072-卜灵 - 镇幽
-
-预览图：https://gamebanana.com/mods/756375
-
-链接①: https://pan.baidu.com/s/1SWz5wbe9VyOaXNFo90eQxw?pwd=pgd6 提取码: pgd6
-
-链接②: https://workupload.com/file/VkvYXUhFHb5 提取码: star
-
-
-
 ### 序列073-白芷-含芳
 
 预览图：https://gamebanana.com/mods/752476
