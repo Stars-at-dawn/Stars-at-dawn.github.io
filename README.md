@@ -45,6 +45,16 @@ r.Streaming.UsingNewKuroStreaming=0
 ---
 ---
 
+## 序列035-守岸人-国韵·金翎-V4.0
+
+预览图：https://www.patreon.com/Morning__Star/posts/shou-ren-guo-yun-179976791
+
+链接①: https://pan.baidu.com/s/1waJye6HR9-t0h1gQ-jygMA?pwd=uiab 提取码: uiab
+
+链接②: https://workupload.com/file/eGWK2aRu8n5  提取码: star
+
+
+
 ### 序列076-露希尔-活力猫猫-V1.0
 
 预览图：https://gamebanana.com/mods/762052
